@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  background: black;
+  color: #eaeaea;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Center content (can remove later for floating window) */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.container > div {
+  margin-bottom: 6px;
+}
+
+/* Large time */
+.time {
+  font-size: 64px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 20px;
+}
+
+/* Medium */
+.temp {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+/* Small */
+.feels,
+.humidity {
+  font-size: 16px;
+  font-weight: 300;
+  opacity: 0.8;
+}
+
+/* Condition (e.g., Clouds, Rain) */
+.condition {
+  font-size: 24px;
+  margin-top: 15px;
+  font-weight: 500;
+}
