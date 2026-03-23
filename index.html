@@ -11,20 +11,42 @@
   <div class="container">
     <div id="time" class="time"></div>
 
-    <div class="weather-row">
-      <img id="icon" class="icon" />
-      <div>
-        <div class="temp">Temp: <span id="temp"></span></div>
-        <div id="condition" class="condition"></div>
+    <!-- Row 1 -->
+    <div class="grid">
+      <div class="left">
+        <div id="icon" class="icon"></div>
+        <span>Temp: <span id="temp"></span></span>
       </div>
     </div>
 
-    <div class="details">
-      <div>Feels like: <span id="feels"></span></div>
-      <div>Humidity: <span id="humidity"></span></div>
+    <!-- Row 2 -->
+    <div class="grid">
+      <div class="left">
+        <span>RH: <span id="humidity"></span></span>
+        <span class="gap"></span>
+        <span>Feels like: <span id="feels"></span></span>
+      </div>
+    </div>
+
+    <!-- Row 3 (NEW: Outlook) -->
+    <div class="grid">
+      <div class="left">
+        <span>Outlook: <span id="condition"></span></span>
+      </div>
+    </div>
+
+    <!-- Forecast -->
+    <div class="forecast">
+      <div class="label"></div>
+      <div id="days" class="values"></div>
+
+      <div class="label">Min</div>
+      <div id="min-row" class="values"></div>
+
+      <div class="label">Max</div>
+      <div id="max-row" class="values"></div>
     </div>
   </div>
-
   <script type="module" src="/src/app.js"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
-  "name": "my-weather-app",
+  "name": "weather-widget",
   "version": "0.0.0",
   "private": true,
   "type": "module",

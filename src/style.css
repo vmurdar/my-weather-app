@@ -4,71 +4,69 @@ body {
   font-family: 'Inter', sans-serif;
 }
 
-/* Center for now (Tauri will override later) */
-body {
+.container {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.92);
+  color: #ffffff;
+  width: 200px;
+}
+
+/* TIME */
+.time {
+  font-size: 30px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+/* ROW GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+/* LEFT GROUP */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ICON (SVG container) */
+.icon {
+  width: 28px;
+  height: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100vh;
 }
 
-/* Glass widget */
-.container {
-  padding: 20px 22px;
-  border-radius: 16px;
-
-  background: rgba(20, 20, 20, 0.65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-
-  border: 1px solid rgba(255, 255, 255, 0.08);
-
-  color: #f1f1f1;
-
-  width: 240px;
+/* spacing between RH and Feels */
+.gap {
+  width: 14px;
 }
 
-/* Time */
-.time {
-  font-size: 48px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  font-variant-numeric: tabular-nums;
-  margin-bottom: 14px;
-}
-
-/* Row with icon */
-.weather-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-/* Icon */
-.icon {
-  width: 52px;
-  height: 52px;
-}
-
-/* Temperature */
-.temp {
-  font-size: 26px;
-  font-weight: 500;
-}
-
-/* Condition */
-.condition {
-  font-size: 14px;
-  opacity: 0.8;
-}
-
-/* Details block */
-.details {
-  margin-top: 10px;
+/* FORECAST */
+.forecast {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  row-gap: 4px;
+  margin-top: 8px;
   font-size: 13px;
-  opacity: 0.7;
+}
 
+.values {
   display: flex;
-  flex-direction: column;
-  gap: 3px;
+  gap: 12px;
+}
+
+.values span {
+  width: 28px;
+  text-align: center;
 }
